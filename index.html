@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Registration Wizard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h1>Registration Wizard</h1>
+
+            <!-- Progress -->
+
+            <div class="progress-container">
+
+                <div id="progressBar" class="progress-bar"></div>
+
+            </div>
+
+            <p id="stepText">Step 1 of 3</p>
+
+            <!-- STEP 1 -->
+
+            <div id="step1" class="step active">
+
+                <h2>Personal Information</h2>
+
+                <div class="input-group">
+
+                    <label>First Name</label>
+
+                    <input
+                        type="text"
+                        id="firstName"
+                        placeholder="Enter First Name">
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Last Name</label>
+
+                    <input
+                        type="text"
+                        id="lastName"
+                        placeholder="Enter Last Name">
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Date of Birth</label>
+
+                    <input
+                        type="date"
+                        id="dob">
+
+                </div>
+
+                <div class="buttons">
+
+                    <button class="btn back" disabled>
+
+                        Back
+
+                    </button>
+
+                    <button
+                        class="btn next"
+                        id="next1"
+                        disabled>
+
+                        Next
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- STEP 2 -->
+
+            <div id="step2" class="step">
+
+                <h2>Account Details</h2>
+
+                <div class="input-group">
+
+                    <label>Email</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter Email">
+
+                    <small id="emailError"></small>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Password</label>
+
+                    <div class="password-box">
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter Password">
+
+                        <i
+                            class="fa-solid fa-eye toggle"
+                            data-target="password"></i>
+
+                    </div>
+
+                    <small id="passwordError"></small>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Confirm Password</label>
+
+                    <div class="password-box">
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm Password">
+
+                        <i
+                            class="fa-solid fa-eye toggle"
+                            data-target="confirmPassword"></i>
+
+                    </div>
+
+                    <small id="confirmError"></small>
+
+                </div>
+
+                <div class="buttons">
+
+                    <button
+                        class="btn back"
+                        id="back2">
+
+                        Back
+
+                    </button>
+
+                    <button
+                        class="btn next"
+                        id="next2"
+                        disabled>
+
+                        Next
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- STEP 3 -->
+
+            <div id="step3" class="step">
+
+                <h2>Review Information</h2>
+
+                <div id="review" class="review-box"></div>
+
+                <div class="buttons">
+
+                    <button
+                        class="btn back"
+                        id="back3">
+
+                        Back
+
+                    </button>
+
+                    <button
+                        class="btn submit"
+                        id="submitBtn">
+
+                        Submit
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- SUCCESS -->
+
+            <div id="success" class="step success">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <h2>Registration Successful</h2>
+
+                <p>Your details have been submitted successfully.</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
